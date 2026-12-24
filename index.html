@@ -5,20 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>A recipe for OnTrack</title>
-<meta property="og:title" content="A recipe for OnTrack">
-<meta property="og:description" content="Tap to open this recipe in OnTrack, then save it or log a serve.">
+<title>Shared from OnTrack</title>
+<meta property="og:title" content="Shared from OnTrack">
+<meta property="og:description" content="Tap to open it in OnTrack, then save it or log it.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-  <p class="eyebrow">Shared recipe</p>
+  <p id="eyebrow" class="eyebrow">Shared recipe</p>
   <h1 id="name">A recipe for OnTrack</h1>
   <p id="summary" class="summary"></p>
   <a id="open" class="button" hidden>Open in OnTrack</a>
   <p id="help" class="help">Opens OnTrack, where you can save the recipe and log a serve or a cooked weight.</p>
   <p id="error" class="error" hidden></p>
-  <p class="foot">The recipe is stored in this link only. This page doesn’t send it anywhere.</p>
+  <p id="foot" class="foot">The recipe is stored in this link only. This page doesn’t send it anywhere.</p>
 </main>
 <script src="app.js"></script>
 </body>
